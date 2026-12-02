@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Maryland
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Maryland, United States, which global-law reads at `united-states/maryland-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Maryland, United States, which global-law reads at `united-states/maryland/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Maryland in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 2,158 decisions from 1689-04-01 to the end of the source (Balt. C. Rep., Md. Ch., H. & McH., H. & J., Bland, Md. App., Wheel. Cr. Cas.).
